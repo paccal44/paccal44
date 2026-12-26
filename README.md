@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ayoub Nait Kaddour
 
-<!--
-**paccal44/paccal44** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Full-Stack Web Developer** | Morocco
 
-Here are some ideas to get you started:
+I build responsive web applications, working across interfaces, APIs and databases. My background includes web development internships and a Bac+2 in digital development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+
+**Front end:** React, JavaScript, HTML5, CSS3, Bootstrap
+
+**Back end:** PHP, Laravel, REST APIs
+
+**Data:** MySQL, SQL
+
+**Tools:** Git, GitHub, Figma
+
+## Selected work
+
+[Stock management microservices](https://github.com/paccal44/gestion-de-stock-cloud) — a training project exploring Express and MongoDB.
+
+## Opportunities
+
+Open to junior full-stack and PHP web development roles.
