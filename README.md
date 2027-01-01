@@ -14,10 +14,6 @@ I build responsive web applications, working across interfaces, APIs and databas
 
 **Tools:** Git, GitHub, Figma
 
-## Selected work
-
-[Stock management microservices](https://github.com/paccal44/gestion-de-stock-cloud) — a training project exploring Express and MongoDB.
-
 ## Opportunities
 
 Open to junior full-stack and PHP web development roles.
